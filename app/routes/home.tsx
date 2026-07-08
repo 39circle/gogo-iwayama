@@ -1,5 +1,5 @@
 import type { Route } from "./+types/home";
-import { Welcome } from "../home/index";
+import { Page } from "../home/index";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -8,5 +8,5 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
-  return <Welcome />;
+  return <Page />;
 }
